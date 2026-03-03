@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <title>Kontak | Website Sederhana</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="profil.html">Profil</a>
+            <a href="layanan.html">Layanan</a>
+            <a href="kontak.html" class="active">Kontak</a>
+        </nav>
+        <header>
+            <h1>Kontak</h1>
+        </header>
+        <main>
+            <section>
+                <h2>Hubungi Kami</h2>
+                    <form onsubmit="kirimPesan(); return false;">
+                        <label>Nama</label><br>
+                        <input type="text" required><br><br>
+
+                        <label>Email</label><br>
+                        <input type="email" required><br><br>
+            
+                        <label>Pesan</label><br>
+                        <textarea rows="4" required></textarea><br><br>
+
+                        <button type="submit">Kirim</button>
+                    </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Jitro Glenn Wilhelm Calveen Mandagi</p>
+        </footer>
+            <script src="js/script.js"></script>
+    </body>
+</html>
